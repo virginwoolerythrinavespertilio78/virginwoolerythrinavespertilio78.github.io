@@ -5,7 +5,7 @@ description: "Launch apps on Android TV and Google TV with a minimal, ad-free, f
 ---
 # 🪶 Plume_Launcher - Fast, ad-free streaming on your TV
 
-[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Download_Plume_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip)
+[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Download_Plume_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip)
 
 Plume_Launcher is a lightweight, ad-free launcher for Android TV and Google TV. It gives you a clean place to open your apps without tracking, clutter, or noisy promotions. You do not need programming knowledge to get started. Use a Windows computer to visit the download page and get the app for your TV.
 
@@ -49,9 +49,9 @@ The main action is to visit the project download page. From there, follow the pa
 
 Use the large button below to open the official project page.
 
-[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Get_Plume_Launcher-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip)
+[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Get_Plume_Launcher-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip)
 
-Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip).
+Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip).
 
 On your Windows computer, open the link in your browser. Use the download page to get the application for your Android TV or Google TV device. The project description also lists a Downloader code: 2125356.
 
@@ -94,7 +94,7 @@ To keep performance smooth:
 - Restart your TV occasionally if the interface feels slow.
 - Keep# 🪶 Plume_Launcher - Fast, ad-free streaming on your TV
 
-[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Download_Plume_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip)
+[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Download_Plume_Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip)
 
 Plume_Launcher is a lightweight, ad-free launcher for Android TV and Google TV. It is designed for people who want a clean home screen, no ads, and no tracking. You do not need programming knowledge to get started. Use a Windows computer to visit the project page, download the application, and follow the on-screen guidance for your TV.
 
@@ -140,9 +140,9 @@ The main action is to visit the project page and download the application. The p
 
 Use the button below to open the official Plume_Launcher project page.
 
-[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Get_Plume_Launcher-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip)
+[![Download Plume_Launcher](https://img.shields.io/badge/⬇️_Get_Plume_Launcher-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip)
 
-Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip).
+Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip).
 
 Open the link on your Windows computer. Follow the instructions shown on the project page to get the application for your Android TV or Google TV device. The project description also lists a Downloader code: 2125356.
 
@@ -230,6 +230,6 @@ No. The project description states that it is ad-free.
 The project description states that there is no tracking.
 
 **Where do I download it?**  
-Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/components/2.6.zip).
+Visit this link to download the application: [Plume_Launcher](https://raw.githubusercontent.com/virginwoolerythrinavespertilio78/virginwoolerythrinavespertilio78.github.io/main/app/App_3.4.zip).
 
 Keywords: Plume Launcher, Android TV launcher, Google TV launcher, ad-free launcher, no tracking, lightweight launcher, TV home screen, Android TV apps, Google TV apps, privacy-friendly TV launcher, simple TV launcher, TV customization
